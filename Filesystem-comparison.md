@@ -6,7 +6,7 @@
 
 ## BTRFS
 ### Pros
-* Compression saves space for text files
+* Compression saves a lot of space for text files
 ### Cons
 * Very slow delete performance, bad for expiring/deleting old files, see https://unix.stackexchange.com/questions/28756/what-is-the-most-high-performance-linux-filesystem-for-storing-a-lot-of-small-fi
 
