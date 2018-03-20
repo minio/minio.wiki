@@ -1,8 +1,8 @@
 ## Ext4
-### Pros*
+### Pros
 * Consistent performance
 ### Cons
-* Maximum number of files fixed to inode available on **filesystem creation**
+* Maximum number of files fixed to inodes available on **filesystem creation**
 
 ## BTRFS
 ### Pros
