@@ -13,6 +13,7 @@
 ### AWS EFS
 ### Pros
 * Pay only for storage used, grows and shrinks automatically
+* Uses NFSv4, can be used for multiple instance simultaneosly
 
 ### Cons
 * Performance only grows if storage size increases
