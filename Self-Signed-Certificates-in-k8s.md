@@ -2,6 +2,36 @@
 
 Create self signed cert manually for KES so you can extend the expiration
 
+### Previous Situation:
+
+* KES messages:
+
+```
+{"message":"2023/01/04 02:23:21 http: TLS handshake error from 10.244.2.9:32816: remote error: tls: bad certificate"}
+{"message":"2023/01/04 02:23:28 http: TLS handshake error from 10.244.3.11:53456: remote error: tls: bad certificate"}
+{"message":"2023/01/04 02:23:28 http: TLS handshake error from 10.244.1.9:56722: remote error: tls: bad certificate"}
+{"message":"2023/01/04 02:23:28 http: TLS handshake error from 10.244.4.11:34152: remote error: tls: bad certificate"}
+{"message":"2023/01/04 02:23:28 http: TLS handshake error from 10.244.2.9:55300: remote error: tls: bad certificate"}
+{"message":"2023/01/04 02:23:28 http: TLS handshake error from 10.244.4.11:34160: remote error: tls: bad certificate"}
+{"message":"2023/01/04 02:24:21 http: TLS handshake error from 10.244.4.11:57746: remote error: tls: bad certificate"}
+{"message":"2023/01/04 02:25:21 http: TLS handshake error from 10.244.3.11:46140: remote error: tls: bad certificate"}
+{"message":"2023/01/04 02:26:21 http: TLS handshake error from 10.244.1.9:39912: remote error: tls: bad certificate"}
+{"message":"2023/01/04 02:26:28 http: TLS handshake error from 10.244.1.9:34282: remote error: tls: bad certificate"}
+{"message":"2023/01/04 02:26:28 http: TLS handshake error from 10.244.4.11:44194: remote error: tls: bad certificate"}
+{"message":"2023/01/04 02:26:28 http: TLS handshake error from 10.244.2.9:50250: remote error: tls: bad certificate"}
+{"message":"2023/01/04 02:26:28 http: TLS handshake error from 10.244.3.11:48754: remote error: tls: bad certificate"}
+{"message":"2023/01/04 02:26:28 http: TLS handshake error from 10.244.2.9:50260: remote error: tls: bad certificate"}
+{"message":"2023/01/04 02:27:21 http: TLS handshake error from 10.244.2.9:58644: remote error: tls: bad certificate"}
+{"message":"2023/01/04 02:27:21 http: TLS handshake error from 10.244.1.9:45242: remote error: tls: bad certificate"}
+{"message":"2023/01/04 02:27:24 http: TLS handshake error from 10.244.1.9:45258: remote error: tls: bad certificate"}
+```
+
+* MinIO messages:
+
+```
+Error: Failure in periodic refresh for IAM (took 0.03s): Post "https://kes-tenant-kes-hl-svc.default.svc.cluster.local:7373/v1/key/decrypt/my-minio-key": x509: certificate has expired or is not yet valid: current time 2023-01-04T02:27:31Z is after 2023-01-04T02:12:40Z (*errors.errorString)
+```
+
 ### Steps:
 
 1. Create the private key:
