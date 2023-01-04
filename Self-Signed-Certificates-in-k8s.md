@@ -181,7 +181,7 @@ data:
 Error: Failure in periodic refresh for IAM (took 0.03s): Post "https://kes-tenant-kes-hl-svc.default.svc.cluster.local:7373/v1/key/decrypt/my-minio-key": x509: certificate has expired or is not yet valid: current time 2023-01-04T02:27:31Z is after 2023-01-04T02:12:40Z (*errors.errorString)
 ```
 
-10. Correct, with new cert no more issue:
+11. Restart KES pod and MinIO Pods and see there are no more issues with the certificate:
 
 ```
 Authenticating to Hashicorp Vault 'http://vault.default.svc.cluster.local:8200' ... 
