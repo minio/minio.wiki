@@ -81,7 +81,7 @@ kubectl apply -f kes-csr.yaml
 kubectl certificate approve kes-csr
 ```
 
-8. Look at it
+8. Look at it and save it
 
 ```sh
 $ k get csr | grep 7d
