@@ -83,8 +83,9 @@ kubectl certificate approve kes-csr
 
 8. Look at it
 
-```
-k get csr
+```sh
+$ k get csr | grep 7d
+kes-csr                       17m   kubernetes.io/kubelet-serving                 kubernetes-admin                                      7d                  Approved,Issued
 ```
 
 ```
