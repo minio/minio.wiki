@@ -96,7 +96,8 @@ k get csr kes-csr -o jsonpath='{.status.certificate}'| base64 -d > public.crt
 9. Modify the secret in the cluster and add two things [copy secret, delete secret, create secret with new values]:
 
 * The private key from step 1
-* The public.crt from last step
+* The `public.crt` from last step
+* Notice they are base64 encoded, please encode prior pasting
 
 ```yaml
 apiVersion: v1
